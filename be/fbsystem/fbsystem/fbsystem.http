@@ -1,0 +1,6 @@
+@fbsystem_HostAddress = http://localhost:5236
+
+GET {{fbsystem_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

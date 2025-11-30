@@ -1,0 +1,13 @@
+D:\DoAnTotNghiep\Project\be\fbsystem\fbsystem.Shared\bin\Debug\net8.0\fbsystem.Shared.deps.json
+D:\DoAnTotNghiep\Project\be\fbsystem\fbsystem.Shared\bin\Debug\net8.0\fbsystem.Shared.dll
+D:\DoAnTotNghiep\Project\be\fbsystem\fbsystem.Shared\bin\Debug\net8.0\fbsystem.Shared.pdb
+D:\DoAnTotNghiep\Project\be\fbsystem\fbsystem.Shared\obj\Debug\net8.0\fbsystem.Shared.csproj.AssemblyReference.cache
+D:\DoAnTotNghiep\Project\be\fbsystem\fbsystem.Shared\obj\Debug\net8.0\fbsystem.Shared.GeneratedMSBuildEditorConfig.editorconfig
+D:\DoAnTotNghiep\Project\be\fbsystem\fbsystem.Shared\obj\Debug\net8.0\fbsystem.Shared.AssemblyInfoInputs.cache
+D:\DoAnTotNghiep\Project\be\fbsystem\fbsystem.Shared\obj\Debug\net8.0\fbsystem.Shared.AssemblyInfo.cs
+D:\DoAnTotNghiep\Project\be\fbsystem\fbsystem.Shared\obj\Debug\net8.0\fbsystem.Shared.csproj.CoreCompileInputs.cache
+D:\DoAnTotNghiep\Project\be\fbsystem\fbsystem.Shared\obj\Debug\net8.0\fbsystem.Shared.dll
+D:\DoAnTotNghiep\Project\be\fbsystem\fbsystem.Shared\obj\Debug\net8.0\refint\fbsystem.Shared.dll
+D:\DoAnTotNghiep\Project\be\fbsystem\fbsystem.Shared\obj\Debug\net8.0\fbsystem.Shared.pdb
+D:\DoAnTotNghiep\Project\be\fbsystem\fbsystem.Shared\obj\Debug\net8.0\ref\fbsystem.Shared.dll
+D:\DoAnTotNghiep\Project\be\fbsystem\fbsystem.Shared\obj\Debug\net8.0\fbsystem.Shared.sourcelink.json

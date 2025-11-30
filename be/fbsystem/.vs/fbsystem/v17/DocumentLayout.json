@@ -1,0 +1,184 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\DoAnTotNghiep\\Project\\be\\fbsystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{93201E52-DE28-4356-9896-0F8BD66C207B}|fbsystem\\fbsystem.csproj|d:\\doantotnghiep\\project\\be\\fbsystem\\fbsystem\\controllers\\tablescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93201E52-DE28-4356-9896-0F8BD66C207B}|fbsystem\\fbsystem.csproj|solutionrelative:fbsystem\\controllers\\tablescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93201E52-DE28-4356-9896-0F8BD66C207B}|fbsystem\\fbsystem.csproj|d:\\doantotnghiep\\project\\be\\fbsystem\\fbsystem\\controllers\\kitchencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93201E52-DE28-4356-9896-0F8BD66C207B}|fbsystem\\fbsystem.csproj|solutionrelative:fbsystem\\controllers\\kitchencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93201E52-DE28-4356-9896-0F8BD66C207B}|fbsystem\\fbsystem.csproj|d:\\doantotnghiep\\project\\be\\fbsystem\\fbsystem\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93201E52-DE28-4356-9896-0F8BD66C207B}|fbsystem\\fbsystem.csproj|solutionrelative:fbsystem\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93201E52-DE28-4356-9896-0F8BD66C207B}|fbsystem\\fbsystem.csproj|d:\\doantotnghiep\\project\\be\\fbsystem\\fbsystem\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93201E52-DE28-4356-9896-0F8BD66C207B}|fbsystem\\fbsystem.csproj|solutionrelative:fbsystem\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EC8D44A-A0B7-4917-BE25-5AAE4B39229E}|fbsystem.Shared\\fbsystem.Shared.csproj|d:\\doantotnghiep\\project\\be\\fbsystem\\fbsystem.shared\\dtos\\dashboarddtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EC8D44A-A0B7-4917-BE25-5AAE4B39229E}|fbsystem.Shared\\fbsystem.Shared.csproj|solutionrelative:fbsystem.shared\\dtos\\dashboarddtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EC8D44A-A0B7-4917-BE25-5AAE4B39229E}|fbsystem.Shared\\fbsystem.Shared.csproj|d:\\doantotnghiep\\project\\be\\fbsystem\\fbsystem.shared\\dtos\\orderdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EC8D44A-A0B7-4917-BE25-5AAE4B39229E}|fbsystem.Shared\\fbsystem.Shared.csproj|solutionrelative:fbsystem.shared\\dtos\\orderdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EC8D44A-A0B7-4917-BE25-5AAE4B39229E}|fbsystem.Shared\\fbsystem.Shared.csproj|d:\\doantotnghiep\\project\\be\\fbsystem\\fbsystem.shared\\dtos\\tabledtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EC8D44A-A0B7-4917-BE25-5AAE4B39229E}|fbsystem.Shared\\fbsystem.Shared.csproj|solutionrelative:fbsystem.shared\\dtos\\tabledtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EC8D44A-A0B7-4917-BE25-5AAE4B39229E}|fbsystem.Shared\\fbsystem.Shared.csproj|d:\\doantotnghiep\\project\\be\\fbsystem\\fbsystem.shared\\models\\table.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EC8D44A-A0B7-4917-BE25-5AAE4B39229E}|fbsystem.Shared\\fbsystem.Shared.csproj|solutionrelative:fbsystem.shared\\models\\table.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93201E52-DE28-4356-9896-0F8BD66C207B}|fbsystem\\fbsystem.csproj|d:\\doantotnghiep\\project\\be\\fbsystem\\fbsystem\\controllers\\paymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93201E52-DE28-4356-9896-0F8BD66C207B}|fbsystem\\fbsystem.csproj|solutionrelative:fbsystem\\controllers\\paymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93201E52-DE28-4356-9896-0F8BD66C207B}|fbsystem\\fbsystem.csproj|d:\\doantotnghiep\\project\\be\\fbsystem\\fbsystem\\controllers\\menuitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93201E52-DE28-4356-9896-0F8BD66C207B}|fbsystem\\fbsystem.csproj|solutionrelative:fbsystem\\controllers\\menuitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OrderDtos.cs",
+              "DocumentMoniker": "D:\\DoAnTotNghiep\\Project\\be\\fbsystem\\fbsystem.Shared\\DTOs\\OrderDtos.cs",
+              "RelativeDocumentMoniker": "fbsystem.Shared\\DTOs\\OrderDtos.cs",
+              "ToolTip": "D:\\DoAnTotNghiep\\Project\\be\\fbsystem\\fbsystem.Shared\\DTOs\\OrderDtos.cs",
+              "RelativeToolTip": "fbsystem.Shared\\DTOs\\OrderDtos.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T17:59:09.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "D:\\DoAnTotNghiep\\Project\\be\\fbsystem\\fbsystem\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "fbsystem\\Controllers\\DashboardController.cs",
+              "ToolTip": "D:\\DoAnTotNghiep\\Project\\be\\fbsystem\\fbsystem\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "fbsystem\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAFIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T17:57:11.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DashboardDtos.cs",
+              "DocumentMoniker": "D:\\DoAnTotNghiep\\Project\\be\\fbsystem\\fbsystem.Shared\\DTOs\\DashboardDtos.cs",
+              "RelativeDocumentMoniker": "fbsystem.Shared\\DTOs\\DashboardDtos.cs",
+              "ToolTip": "D:\\DoAnTotNghiep\\Project\\be\\fbsystem\\fbsystem.Shared\\DTOs\\DashboardDtos.cs",
+              "RelativeToolTip": "fbsystem.Shared\\DTOs\\DashboardDtos.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA5wBYAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T17:55:57.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TableDtos.cs",
+              "DocumentMoniker": "D:\\DoAnTotNghiep\\Project\\be\\fbsystem\\fbsystem.Shared\\DTOs\\TableDtos.cs",
+              "RelativeDocumentMoniker": "fbsystem.Shared\\DTOs\\TableDtos.cs",
+              "ToolTip": "D:\\DoAnTotNghiep\\Project\\be\\fbsystem\\fbsystem.Shared\\DTOs\\TableDtos.cs",
+              "RelativeToolTip": "fbsystem.Shared\\DTOs\\TableDtos.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAmwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T16:36:32.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TablesController.cs",
+              "DocumentMoniker": "D:\\DoAnTotNghiep\\Project\\be\\fbsystem\\fbsystem\\Controllers\\TablesController.cs",
+              "RelativeDocumentMoniker": "fbsystem\\Controllers\\TablesController.cs",
+              "ToolTip": "D:\\DoAnTotNghiep\\Project\\be\\fbsystem\\fbsystem\\Controllers\\TablesController.cs",
+              "RelativeToolTip": "fbsystem\\Controllers\\TablesController.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAgwEAAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T16:16:36.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "KitchenController.cs",
+              "DocumentMoniker": "D:\\DoAnTotNghiep\\Project\\be\\fbsystem\\fbsystem\\Controllers\\KitchenController.cs",
+              "RelativeDocumentMoniker": "fbsystem\\Controllers\\KitchenController.cs",
+              "ToolTip": "D:\\DoAnTotNghiep\\Project\\be\\fbsystem\\fbsystem\\Controllers\\KitchenController.cs",
+              "RelativeToolTip": "fbsystem\\Controllers\\KitchenController.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAuwEsAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T15:18:49.013Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "D:\\DoAnTotNghiep\\Project\\be\\fbsystem\\fbsystem\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "fbsystem\\Controllers\\OrdersController.cs",
+              "ToolTip": "D:\\DoAnTotNghiep\\Project\\be\\fbsystem\\fbsystem\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "fbsystem\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAwAABAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T15:10:13.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Table.cs",
+              "DocumentMoniker": "D:\\DoAnTotNghiep\\Project\\be\\fbsystem\\fbsystem.Shared\\Models\\Table.cs",
+              "RelativeDocumentMoniker": "fbsystem.Shared\\Models\\Table.cs",
+              "ToolTip": "D:\\DoAnTotNghiep\\Project\\be\\fbsystem\\fbsystem.Shared\\Models\\Table.cs",
+              "RelativeToolTip": "fbsystem.Shared\\Models\\Table.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwB4AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T16:06:17.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PaymentsController.cs",
+              "DocumentMoniker": "D:\\DoAnTotNghiep\\Project\\be\\fbsystem\\fbsystem\\Controllers\\PaymentsController.cs",
+              "RelativeDocumentMoniker": "fbsystem\\Controllers\\PaymentsController.cs",
+              "ToolTip": "D:\\DoAnTotNghiep\\Project\\be\\fbsystem\\fbsystem\\Controllers\\PaymentsController.cs",
+              "RelativeToolTip": "fbsystem\\Controllers\\PaymentsController.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAkwGIAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T14:42:13.113Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MenuItemsController.cs",
+              "DocumentMoniker": "D:\\DoAnTotNghiep\\Project\\be\\fbsystem\\fbsystem\\Controllers\\MenuItemsController.cs",
+              "RelativeDocumentMoniker": "fbsystem\\Controllers\\MenuItemsController.cs",
+              "ToolTip": "D:\\DoAnTotNghiep\\Project\\be\\fbsystem\\fbsystem\\Controllers\\MenuItemsController.cs",
+              "RelativeToolTip": "fbsystem\\Controllers\\MenuItemsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKcAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T14:53:11.275Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

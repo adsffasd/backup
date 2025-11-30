@@ -1,0 +1,32 @@
+.input-group .form-control:focus {
+  box-shadow: none;
+  z-index: auto; /* Trả z-index về mặc định */
+}
+
+.input-group:focus-within {
+  box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+  border-color: #86b7fe;
+  z-index: 5; 
+}
+
+.input-group {
+  border-radius: var(--bs-border-radius);
+  transition: box-shadow .15s ease-in-out;
+}
+
+.card-body > .table-responsive {
+    min-height: 400px; 
+}
+
+.table-card {
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.table-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.text-bronze {
+    color: #cd7f32 !important; /* Màu đồng */
+}
