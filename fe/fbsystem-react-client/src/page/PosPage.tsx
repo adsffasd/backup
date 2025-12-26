@@ -166,7 +166,7 @@ const PosPage = () => {
         switch(status){
             case 0: return 'outline-success';
             case 1: return 'outline-danger';
-            case 2: return 'outline-warning';
+            case 2: return 'outline-info';
             default: return 'outline-secondary';
         }
     };
@@ -198,6 +198,9 @@ const PosPage = () => {
                             <Dropdown.Item onClick={handleLogout}>
                                 <i className="bi bi-box-arrow-right me-2"></i>
                                 Đăng xuất
+                            </Dropdown.Item>
+                            <Dropdown.Item onClick={() => navigate('/profile')}>
+                                <i className="bi bi-person-badge me-2"></i> Hồ sơ cá nhân
                             </Dropdown.Item>
                         </Dropdown.Menu>
                     </Dropdown>
@@ -278,7 +281,7 @@ const PosPage = () => {
                 </BootstrapModal.Body>
                 <BootstrapModal.Footer>
                     <Button variant="outline-danger" className="me-auto" onClick={handleCancelReservation}>Hủy đặt</Button>
-                    <Button variant="success" onClick={handleCheckIn}>Khách đã đến (Vào Order)</Button>
+                    <Button variant="outline-success" onClick={handleCheckIn}>Order</Button>
                 </BootstrapModal.Footer>
             </BootstrapModal>
         </div>

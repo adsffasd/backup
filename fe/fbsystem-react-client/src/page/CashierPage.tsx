@@ -15,6 +15,7 @@ import { QRCodeCanvas } from 'qrcode.react';
 import DatePicker from 'react-datepicker';
 import "react-datepicker/dist/react-datepicker.css";
 import * as signalR from '@microsoft/signalr';
+import { useNavigate } from "react-router-dom";
 
 interface jsPDFWithAutoTable extends jsPDF {
     autoTable: (options: any) => jsPDF;
@@ -70,6 +71,7 @@ const CashierPage = () => {
     const [isSaving, setIsSaving] = useState(false);
 
     const [selectedOrderIdForVat, setSelectedOrderIdForVat] = useState<number | null>(null);
+    const navigate = useNavigate();
 
     const fetchOpenOrders = async () => {
         try {
@@ -945,10 +947,9 @@ const CashierPage = () => {
                                 <i className="bi bi-search me-2"></i>
                                 Tra cứu Hóa đơn
                             </Dropdown.Item>
-                            {/* <Dropdown.Item onClick={handleLogout}>
-                                <i className="bi bi-box-arrow-right me-2"></i>
-                                Đăng xuất
-                            </Dropdown.Item> */}
+                            <Dropdown.Item onClick={() => navigate('/profile')}>
+                                <i className="bi bi-person-badge me-2"></i> Hồ sơ cá nhân
+                            </Dropdown.Item>
                         </Dropdown.Menu>
                     </Dropdown>
                 )}

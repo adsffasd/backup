@@ -6,11 +6,15 @@ using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.IdentityModel.Tokens;
+using OfficeOpenXml;
 using QuestPDF.Infrastructure;
+using System.ComponentModel;
 using System.Text;
 
 var builder = WebApplication.CreateBuilder(args);
 
+//Environment.SetEnvironmentVariable("EPPlusLicenseContext", "NonCommercial");
+ExcelPackage.LicenseContext = OfficeOpenXml.LicenseContext.NonCommercial;
 // Add services to the container.
 QuestPDF.Settings.License = LicenseType.Community;
 builder.Services.AddControllers()

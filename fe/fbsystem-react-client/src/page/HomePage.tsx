@@ -5,6 +5,7 @@ import { Row, Col, Card, Spinner, Alert, ListGroup, Badge, Button } from 'react-
 import { useAuthStore } from '../stores/authStore';
 import RevenueChart from '../components/RevenueChart';
 import * as signalR from '@microsoft/signalr';
+import { toast } from 'react-toastify';
 
 const HomePage = () => {
     const [stats, setStats] = useState<DashboardStatsDto | null>(null);
@@ -13,7 +14,7 @@ const HomePage = () => {
     const [chartDays, setChartDays] = useState(7);
     const [refreshChartTrigger, setRefreshChartTrigger] = useState(0);
 
-    const { userInfo, token } = useAuthStore();
+    const { token } = useAuthStore();
 
     const fetchStats = useCallback(async (isSilent = false) => {
         if (!isSilent) setIsLoading(true);
@@ -43,8 +44,12 @@ const HomePage = () => {
 
         connection.on("RefreshDashboard", () => {
             console.log("SignalR Dashboard: Nhận tín hiệu -> Cập nhật số liệu.");
-            fetchStats(true); // Tải lại số liệu (không xoay vòng)
-            setRefreshChartTrigger(prev => prev + 1); // Báo cho biểu đồ vẽ lại
+            fetchStats(true); 
+            setRefreshChartTrigger(prev => prev + 1); 
+        });
+
+        connection.on("ReceiveNotification", (message: string) => {
+            toast.info(message, { autoClose: 10000 }); 
         });
 
         const startTimeout = setTimeout(async () => {
@@ -52,6 +57,7 @@ const HomePage = () => {
                 if (connection.state === signalR.HubConnectionState.Disconnected) {
                     await connection.start();
                     await connection.invoke("JoinGroup", "Dashboard");
+                    await connection.invoke("JoinGroup", "Admin");
                 }
             } catch (err) { console.error(err); }
         }, 100);
@@ -78,8 +84,7 @@ const HomePage = () => {
 
     return (
         <div className="p-4">
-            <h2 className="mb-4">Chào mừng trở lại, {userInfo?.username || 'Admin'}!</h2>
-            <p className="text-muted">Tổng quan nhanh về tình hình kinh doanh hôm nay.</p>
+            {/* <h2 className="mb-4">{userInfo?.username || 'Admin'}</h2> */}
 
             {/* 4 Thẻ thống kê chính - ĐÃ CẬP NHẬT LÊN 4 CỘT (md={3}) */}
             <Row className="mb-4 g-4">

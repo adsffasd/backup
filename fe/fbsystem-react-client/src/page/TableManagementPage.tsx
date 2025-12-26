@@ -200,7 +200,7 @@ const TableManagementPage = () => {
                             <tr key={table.tableId} className={!table.isAvailable ? 'table-secondary' : ''}>
                                 <td>{table.name}</td>
                                 <td>
-                                    <span className={`badge bg-${table.status === 0 ? 'success' : table.status === 1 ? 'warning' : 'info'}`}>
+                                    <span className={`badge bg-${table.status === 0 ? 'success' : table.status === 1 ? 'danger' : 'info'}`}>
                                       {table.status === 0 ? 'Trống' : table.status === 1 ? 'Đang phục vụ' : 'Đã đặt trước'}
                                     </span>
                                     {/* {table.status === 2 && (

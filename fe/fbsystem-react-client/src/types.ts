@@ -296,3 +296,19 @@ export interface StockUpdateDto {
   menuItemId: number; 
   stockQuantity: number; 
 }
+
+export interface UserProfileDto {
+    username: string;
+    fullName: string;
+    email: string;
+    phoneNumber: string;
+    role: string;
+}
+
+export interface SystemNotificationDto {
+    id: number;
+    message: string;
+    createdAt: string; // ISO Date
+    isRead: boolean;
+    type: string;
+}

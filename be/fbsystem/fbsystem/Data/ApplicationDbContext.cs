@@ -20,6 +20,7 @@ namespace fbsystem.Data
         public DbSet<Payment> Payments { get; set; }
         public DbSet<VATInvoice> VATInvoices { get; set; }
         public DbSet<Customer> Customers { get; set; }
+        public DbSet<SystemNotification> SystemNotifications { get; set; }
 
 
         protected override void OnModelCreating(ModelBuilder builder)

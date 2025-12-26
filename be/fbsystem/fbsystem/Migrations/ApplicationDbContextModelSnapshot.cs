@@ -276,7 +276,7 @@ namespace fbsystem.Migrations
                         {
                             Id = "a1b2c3d4-e5f6-7890-1234-567890abcdef",
                             AccessFailedCount = 0,
-                            ConcurrencyStamp = "c8d212a7-3985-4310-9a37-0ed4eb3ba8cf",
+                            ConcurrencyStamp = "c8a38d5c-5911-4e9d-9a3b-267fd2c98c11",
                             Email = "admin@fbservice.com",
                             EmailConfirmed = true,
                             FullName = "",
@@ -284,9 +284,9 @@ namespace fbsystem.Migrations
                             LockoutEnabled = false,
                             NormalizedEmail = "ADMIN@FBSERVICE.COM",
                             NormalizedUserName = "ADMIN",
-                            PasswordHash = "AQAAAAIAAYagAAAAENi2xF6tINyC8O0o/DLQx9lUZWyjTAvewE8yR3SPaSbjXCl2UuvK1Wma69LkwpIwqA==",
+                            PasswordHash = "AQAAAAIAAYagAAAAEMmCIBfT85IA89GUTU0EFue+SD3Yldt3iTgLwWAJQGNL+m+W7VmHx2aRRR4zfvusQA==",
                             PhoneNumberConfirmed = false,
-                            SecurityStamp = "143e2ea2-28a6-4f17-9ef1-b75e99eeca31",
+                            SecurityStamp = "f0519ac0-03d7-4de6-bcad-dcab13f4b9f1",
                             TwoFactorEnabled = false,
                             UserName = "admin"
                         });
@@ -532,6 +532,33 @@ namespace fbsystem.Migrations
                     b.HasKey("ShiftId");
 
                     b.ToTable("Shifts");
+                });
+
+            modelBuilder.Entity("fbsystem.Shared.Models.SystemNotification", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<DateTime>("CreatedAt")
+                        .HasColumnType("datetime2");
+
+                    b.Property<bool>("IsRead")
+                        .HasColumnType("bit");
+
+                    b.Property<string>("Message")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("Type")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("SystemNotifications");
                 });
 
             modelBuilder.Entity("fbsystem.Shared.Models.Table", b =>

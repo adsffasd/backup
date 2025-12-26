@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("fbsystem.Shared")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+554728c2eaabb40e5709b8e746e0b68e60f95ac0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d07fa3bc682342fe6ce2ce87d3c7e75b564a88d4")]
 [assembly: System.Reflection.AssemblyProductAttribute("fbsystem.Shared")]
 [assembly: System.Reflection.AssemblyTitleAttribute("fbsystem.Shared")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

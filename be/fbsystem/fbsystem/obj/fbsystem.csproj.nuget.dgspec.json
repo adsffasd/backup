@@ -127,6 +127,10 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "dependencies": {
+            "EPPlus": {
+              "target": "Package",
+              "version": "[7.7.3, )"
+            },
             "MailKit": {
               "target": "Package",
               "version": "[4.14.1, )"

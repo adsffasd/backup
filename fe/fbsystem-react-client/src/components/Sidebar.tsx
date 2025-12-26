@@ -30,7 +30,8 @@ const Sidebar = () => {
       </a>
       <hr />
       <Nav variant="pills" className="flex-column mb-auto">
-        {(isAdmin || isManager) && (
+        {/* {(isAdmin || isManager) && ( */}
+        {isAdmin && (
           <Nav.Item>
             <NavLink to="/dashboard" className="nav-link text-white">
               <i className="bi bi-house-door me-2"></i>
@@ -52,7 +53,7 @@ const Sidebar = () => {
           <Nav.Item>
             <NavLink to="/users" className="nav-link text-white">
               <i className="bi bi-people me-2"></i>
-              Quản lý Nhân viên
+              Nhân viên
             </NavLink>
           </Nav.Item>
         )}
@@ -62,7 +63,7 @@ const Sidebar = () => {
           <Nav.Item>
             <NavLink to="/menu" className="nav-link text-white">
               <i className="bi bi-journal-text me-2"></i>
-              Quản lý Thực đơn
+              Thực đơn
             </NavLink>
           </Nav.Item>
         )}
@@ -71,7 +72,7 @@ const Sidebar = () => {
           <Nav.Item>
             <NavLink to="/inventory" className="nav-link text-white">
               <i className="bi bi-box-seam me-2"></i>
-              Quản lý Kho
+              Kho
             </NavLink>
           </Nav.Item>
         )}
@@ -81,7 +82,7 @@ const Sidebar = () => {
           <Nav.Item>
             <NavLink to="/tables" className="nav-link text-white">
               <i className="bi bi-table me-2"></i>
-              Quản lý Bàn
+              Bàn
             </NavLink>
           </Nav.Item>
         )}
@@ -91,7 +92,7 @@ const Sidebar = () => {
           <Nav.Item>
             <NavLink to="/shifts" className="nav-link text-white">
               <i className="bi bi-clock-history me-2"></i>
-              Quản lý Ca làm
+              Ca làm
             </NavLink>
           </Nav.Item>
         )}
@@ -100,7 +101,7 @@ const Sidebar = () => {
           <Nav.Item>
             <NavLink to="/customers" className="nav-link text-white">
               <i className="bi bi-person-lines-fill me-2"></i>
-              Quản lý Khách hàng
+              Khách hàng
             </NavLink>
           </Nav.Item>
         )}
@@ -109,7 +110,7 @@ const Sidebar = () => {
           <Nav.Item>
             <NavLink to="/admin/vatinvoices" className="nav-link text-white">
               <i className="bi bi-receipt-cutoff me-2"></i>
-              Quản lý Hóa đơn VAT
+              Hóa đơn VAT
             </NavLink>
           </Nav.Item>
         )}
@@ -118,7 +119,7 @@ const Sidebar = () => {
           <Nav.Item>
             <NavLink to="/reports/sales-history" className="nav-link text-white">
               <i className="bi bi-graph-up me-2"></i>
-              Báo cáo Doanh thu
+              Doanh thu
             </NavLink>
           </Nav.Item>
         )}
@@ -140,8 +141,6 @@ const Sidebar = () => {
             </Nav.Item>
           </>
         )}
-
-        {/* Đã xóa link /cashier */}
 
       </Nav>
       <hr />

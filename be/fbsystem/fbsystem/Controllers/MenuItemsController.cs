@@ -7,6 +7,7 @@ using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.SignalR;
 using Microsoft.EntityFrameworkCore;
+using OfficeOpenXml;
 
 namespace fbsystem.Controllers
 {
@@ -168,6 +169,115 @@ namespace fbsystem.Controllers
             await _hubContext.Clients.Group("POS").SendAsync("UpdateStock", updateDto);
 
             return NoContent();
+        }
+
+        [HttpPost("import")]
+        [Authorize(Roles = "Admin,Quản lý")]
+        public async Task<IActionResult> ImportMenuItems(IFormFile file)
+        {
+            if (file == null || file.Length <= 0) return BadRequest("Vui lòng chọn file Excel.");
+
+            var listErrors = new List<string>();
+            var successCount = 0;
+            var newCategoriesCount = 0;
+
+            try
+            {
+                using (var stream = new MemoryStream())
+                {
+                    await file.CopyToAsync(stream);
+                    using (var package = new ExcelPackage(stream))
+                    {
+                        var worksheet = package.Workbook.Worksheets[0];
+                        var rowCount = worksheet.Dimension.Rows;
+
+                        var existingCategories = await _context.Categories.ToListAsync();
+
+                        for (int row = 2; row <= rowCount; row++)
+                        {
+                            try
+                            {
+                                var name = worksheet.Cells[row, 1].Value?.ToString()?.Trim();       // Tên món
+                                var categoryName = worksheet.Cells[row, 2].Value?.ToString()?.Trim(); // Tên danh mục
+                                var priceStr = worksheet.Cells[row, 3].Value?.ToString()?.Trim();   // Giá
+                                var stockStr = worksheet.Cells[row, 4].Value?.ToString()?.Trim();   // Tồn kho
+                                var description = worksheet.Cells[row, 5].Value?.ToString()?.Trim(); // Mô tả
+                                var stationStr = worksheet.Cells[row, 6].Value?.ToString()?.Trim();
+
+
+                                if (string.IsNullOrEmpty(name) || string.IsNullOrEmpty(categoryName) || string.IsNullOrEmpty(priceStr))
+                                {
+                                    listErrors.Add($"Dòng {row}: Thiếu thông tin bắt buộc.");
+                                    continue;
+                                }
+                                if (!decimal.TryParse(priceStr, out decimal price))
+                                {
+                                    listErrors.Add($"Dòng {row}: Giá không hợp lệ.");
+                                    continue;
+                                }
+                                int stock = 0; int.TryParse(stockStr, out stock);
+
+                                if (await _context.MenuItems.AnyAsync(m => m.Name == name))
+                                {
+                                    listErrors.Add($"Dòng {row}: Món '{name}' đã tồn tại.");
+                                    continue;
+                                }
+
+                                var category = existingCategories.FirstOrDefault(c => c.Name.Equals(categoryName, StringComparison.OrdinalIgnoreCase));
+                                if (category == null)
+                                {
+                                    var targetStation = ProcessingStation.Kitchen; // Mặc định là Bếp
+                                    if (!string.IsNullOrEmpty(stationStr) && stationStr.Equals("Bar", StringComparison.OrdinalIgnoreCase))
+                                    {
+                                        targetStation = ProcessingStation.Bar;
+                                    }
+
+                                    category = new Category
+                                    {
+                                        Name = categoryName,
+                                        TargetStation = targetStation
+                                    };
+                                    _context.Categories.Add(category);
+                                    await _context.SaveChangesAsync();
+
+                                    existingCategories.Add(category);
+                                    newCategoriesCount++;
+                                }
+
+                                // 5. Tạo Món ăn
+                                var newItem = new MenuItem
+                                {
+                                    Name = name,
+                                    CategoryId = category.CategoryId,
+                                    Price = price,
+                                    StockQuantity = stock,
+                                    Description = description,
+                                    ImageUrl = "",
+                                    IsAvailable = stock > 0
+                                };
+
+                                _context.MenuItems.Add(newItem);
+                                successCount++;
+                            }
+                            catch (Exception ex)
+                            {
+                                listErrors.Add($"Dòng {row}: Lỗi hệ thống - {ex.Message}");
+                            }
+                        }
+                        await _context.SaveChangesAsync();
+                    }
+                }
+
+                return Ok(new
+                {
+                    message = $"Thành công: {successCount} món. (Đã tạo mới {newCategoriesCount} danh mục).",
+                    errors = listErrors
+                });
+            }
+            catch (Exception ex)
+            {
+                return StatusCode(500, "Lỗi xử lý file: " + ex.Message);
+            }
         }
     }
 }

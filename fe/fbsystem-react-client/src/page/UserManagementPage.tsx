@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useState, useRef } from "react";
 import type { FormEvent, ChangeEvent } from "react";
 import axiosInstance from "../api/axiosInstance";
 import {Table, Spinner, Alert, Button, Modal as BootstrapModal, Form, Card, Row, Col} from "react-bootstrap";
@@ -22,6 +22,8 @@ const UserManagementPage = () => {
   const [isSaving, setIsSaving] = useState(false);
   const [editingUser, setEditingUser] = useState<User | null>(null);
   const [formData, setFormData] = useState<FormDataType>({});
+
+  const fileInputRef = useRef<HTMLInputElement>(null);
 
   const fetchUsers = async () => {
     setIsLoading(true);
@@ -123,6 +125,68 @@ const UserManagementPage = () => {
     return matchesRole && matchesSearchTerm;
   });
 
+  const handleImportClick = () => {
+        // Kích hoạt click vào input file ẩn
+        fileInputRef.current?.click();
+    };
+
+const handleFileChange = async (event: React.ChangeEvent<HTMLInputElement>) => {
+        const file = event.target.files?.[0];
+        if (!file) return;
+
+        if (!file.name.match(/\.(xlsx|xls)$/)) {
+            toast.error("Vui lòng chọn file Excel (.xlsx, .xls)");
+            return;
+        }
+
+        const formData = new FormData();
+        formData.append("file", file);
+
+        const toastId = toast.loading("Đang tải lên và xử lý...", { position: "top-center" });
+
+        try {
+            const response = await axiosInstance.post('/api/account/import', formData, {
+                headers: { 'Content-Type': 'multipart/form-data' }
+            });
+            
+            const { message, errors } = response.data;
+            const hasErrors = errors && errors.length > 0;
+
+            if (hasErrors) {
+                toast.update(toastId, { 
+                    render: `${message} (Có ${errors.length} dòng lỗi)`, 
+                    type: "warning", // Màu vàng cảnh báo
+                    isLoading: false, 
+                    autoClose: 5000 
+                });
+                
+                setTimeout(() => {
+                     alert("Chi tiết các dòng bị lỗi:\n\n" + errors.join("\n"));
+                }, 500);
+            } else {
+                toast.update(toastId, { 
+                    render: message, 
+                    type: "success", 
+                    isLoading: false, 
+                    autoClose: 3000 
+                });
+            }
+            fetchUsers();
+
+        } catch (err: any) {
+            toast.update(toastId, { 
+                render: err.response?.data || "Lỗi khi import file.", 
+                type: "error", 
+                isLoading: false, 
+                autoClose: 4000 
+            });
+        } finally {
+            // Reset ô input để chọn lại được file cũ nếu cần sửa
+            if (fileInputRef.current) fileInputRef.current.value = "";
+        }
+    };
+
+
   if (isLoading) return <Spinner animation="border" />;
   if (error) return <Alert variant="danger">{error}</Alert>;
 
@@ -158,8 +222,18 @@ const UserManagementPage = () => {
                 value={searchTerm}
                 onChange={(e) => setSearchTerm(e.target.value)}
               />
-              <Button variant="primary" onClick={handleShowAddModal}>
+              <Button variant="primary" onClick={handleShowAddModal} className="me-2">
                 + Thêm mới
+              </Button>
+              <input 
+                type="file" 
+                hidden 
+                ref={fileInputRef} 
+                onChange={handleFileChange} 
+                accept=".xlsx, .xls" 
+                />
+              <Button variant="success" onClick={handleImportClick} className="me-1">
+                Import Excel
               </Button>
             </div>
           </Col>

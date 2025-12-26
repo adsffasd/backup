@@ -19,6 +19,8 @@ import VatManagementPage from './page/VatManagementPage';
 import InventoryManagementPage from './page/InventoryManagementPage';
 import CustomerManagementPage from './page/CustomerManagementPage';
 import SalesReportsPage from './page/SalesReportsPage';
+import UserProfilePage from './page/UserProfilePage';
+import PrivateRoute from './components/PrivateRoute';
 
 function App() {
   const { token, userInfo } = useAuthStore();
@@ -75,6 +77,7 @@ function App() {
           <Route path="/order/:tableId" element={<OrderPage />} />
           <Route path="/cashier" element={<CashierPage />} />
           <Route path="/kds/:station" element={<KdsPage />} />
+          <Route path="/profile" element={<PrivateRoute> <UserProfilePage /> </PrivateRoute>} />
         </Route>
 
         <Route path="*" element={<div>Trang không tồn tại</div>} />
